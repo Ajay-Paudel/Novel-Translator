@@ -1,0 +1,5 @@
+{
+  "name": "Epub Novel Translator",
+  "description": "An application to translate Chinese EPUB novels or refine machine-translated English novels into natural, fluent English using AI. The app processes the book in manageable chunks to ensure reliable translation.",
+  "requestFramePermissions": []
+}
